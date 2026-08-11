@@ -1,6 +1,5 @@
 const express = require('express');
 const app = express();
-const PORT = 3001;
 const mysql = require('mysql2');
 
 const db = mysql.createConnection({
@@ -17,7 +16,7 @@ db.connect(err => {
         console.log('Berhasil konek ke database Glowlist');
     }
 });
-
+const PORT = 3001;
 app.use(express.json());
 
 app.get('/', (req,res) => {
